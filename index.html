@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PH-Composer Brand Proof Sheet</title>
+  <link rel="icon" href="assets/web/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens/brand.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 48px 72px;
+      font-family: var(--phc-font-sans);
+      color: var(--phc-ink);
+      background: #fafafa;
+      line-height: 1.5;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+    h2 { margin: 40px 0 12px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+    p.lead { margin: 0 0 28px; color: var(--phc-ink-muted); max-width: 72ch; }
+    .ground-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 20px; }
+    .ground {
+      border: 1px solid var(--phc-border);
+      border-radius: 10px;
+      padding: 20px 24px;
+    }
+    .ground.white { background: #ffffff; }
+    .ground.tinted { background: #f6f3ec; }
+    .ground-label {
+      font-family: var(--phc-font-mono);
+      font-size: 12px;
+      color: var(--phc-ink-muted);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 20px; }
+    .cell { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .cell img { display: block; image-rendering: auto; }
+    .cell code { font-family: var(--phc-font-mono); font-size: 11px; color: var(--phc-ink-muted); }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .swatch {
+      border: 1px solid var(--phc-border);
+      border-radius: 8px;
+      background: #ffffff;
+      padding: 10px;
+    }
+    .swatch-chip { height: 56px; border-radius: 6px; border: 1px solid rgba(51, 38, 29, 0.12); margin-bottom: 8px; }
+    .swatch strong { display: block; font-size: 13px; }
+    .swatch code { font-family: var(--phc-font-mono); font-size: 12px; color: var(--phc-ink-muted); }
+    .social-preview { max-width: 600px; width: 100%; height: auto; border: 1px solid var(--phc-border); border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>PH-Composer Brand Proof Sheet</h1>
+  <p class="lead">
+    Every exported mark, pixel size (16 px to 512 px; 16 and 24 px use the windowless plain variant),
+    wordmark lockup, SketchUp toolbar icon, favicon, and social preview card on both
+    <code>#ffffff</code> and <code>#f6f3ec</code> grounds.
+  </p>
+
+  <h2>1. Palette</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="swatch-chip" style="background:#f6f3ec"></div><strong>White</strong><code>#f6f3ec</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#d9a66b"></div><strong>Maple</strong><code>#d9a66b</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#c68a4e"></div><strong>Deep maple</strong><code>#c68a4e</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#b8d430"></div><strong>Green (Suite)</strong><code>#b8d430</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#f2691e"></div><strong>Orange (SketchUp)</strong><code>#f2691e</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#c8500e"></div><strong>Orange button</strong><code>#c8500e</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#b84a0c"></div><strong>Orange text</strong><code>#b84a0c</code></div>
+    <div class="swatch"><div class="swatch-chip" style="background:#33261d"></div><strong>Espresso</strong><code>#33261d</code></div>
+  </div>
+
+  <h2>2. Suite mark (green #b8d430) at actual pixel sizes</h2>
+  <div class="ground-grid">
+    <div class="ground white">
+      <span class="ground-label">Ground: #ffffff</span>
+      <div class="row">
+        <div class="cell"><img src="assets/png/lift-16.png" width="16" height="16" alt="16px"><code>16px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-24.png" width="24" height="24" alt="24px"><code>24px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-32.png" width="32" height="32" alt="32px"><code>32px</code></div>
+        <div class="cell"><img src="assets/png/lift-64.png" width="64" height="64" alt="64px"><code>64px</code></div>
+        <div class="cell"><img src="assets/png/lift-128.png" width="128" height="128" alt="128px"><code>128px</code></div>
+      </div>
+    </div>
+    <div class="ground tinted">
+      <span class="ground-label">Ground: #f6f3ec</span>
+      <div class="row">
+        <div class="cell"><img src="assets/png/lift-16.png" width="16" height="16" alt="16px"><code>16px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-24.png" width="24" height="24" alt="24px"><code>24px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-32.png" width="32" height="32" alt="32px"><code>32px</code></div>
+        <div class="cell"><img src="assets/png/lift-64.png" width="64" height="64" alt="64px"><code>64px</code></div>
+        <div class="cell"><img src="assets/png/lift-128.png" width="128" height="128" alt="128px"><code>128px</code></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>3. SketchUp product mark (orange #f2691e) at actual pixel sizes</h2>
+  <div class="ground-grid">
+    <div class="ground white">
+      <span class="ground-label">Ground: #ffffff</span>
+      <div class="row">
+        <div class="cell"><img src="assets/png/lift-sketchup-16.png" width="16" height="16" alt="16px"><code>16px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-24.png" width="24" height="24" alt="24px"><code>24px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-32.png" width="32" height="32" alt="32px"><code>32px</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-64.png" width="64" height="64" alt="64px"><code>64px</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-128.png" width="128" height="128" alt="128px"><code>128px</code></div>
+      </div>
+    </div>
+    <div class="ground tinted">
+      <span class="ground-label">Ground: #f6f3ec</span>
+      <div class="row">
+        <div class="cell"><img src="assets/png/lift-sketchup-16.png" width="16" height="16" alt="16px"><code>16px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-24.png" width="24" height="24" alt="24px"><code>24px plain</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-32.png" width="32" height="32" alt="32px"><code>32px</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-64.png" width="64" height="64" alt="64px"><code>64px</code></div>
+        <div class="cell"><img src="assets/png/lift-sketchup-128.png" width="128" height="128" alt="128px"><code>128px</code></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>4. Wordmark lockups</h2>
+  <div class="ground-grid">
+    <div class="ground white">
+      <span class="ground-label">Ground: #ffffff</span>
+      <div class="row">
+        <div class="cell"><img src="assets/lockups/lockup-suite-horizontal.svg" alt="Suite horizontal"><code>suite-horizontal</code></div>
+        <div class="cell"><img src="assets/lockups/lockup-sketchup-horizontal.svg" alt="SketchUp horizontal"><code>sketchup-horizontal</code></div>
+      </div>
+      <div class="row" style="margin-top:20px">
+        <div class="cell"><img src="assets/lockups/lockup-suite-stacked.svg" alt="Suite stacked"><code>suite-stacked</code></div>
+        <div class="cell"><img src="assets/lockups/lockup-sketchup-stacked.svg" alt="SketchUp stacked"><code>sketchup-stacked</code></div>
+      </div>
+    </div>
+    <div class="ground tinted">
+      <span class="ground-label">Ground: #f6f3ec</span>
+      <div class="row">
+        <div class="cell"><img src="assets/lockups/lockup-suite-horizontal.svg" alt="Suite horizontal"><code>suite-horizontal</code></div>
+        <div class="cell"><img src="assets/lockups/lockup-sketchup-horizontal.svg" alt="SketchUp horizontal"><code>sketchup-horizontal</code></div>
+      </div>
+      <div class="row" style="margin-top:20px">
+        <div class="cell"><img src="assets/lockups/lockup-suite-stacked.svg" alt="Suite stacked"><code>suite-stacked</code></div>
+        <div class="cell"><img src="assets/lockups/lockup-sketchup-stacked.svg" alt="SketchUp stacked"><code>sketchup-stacked</code></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>5. Crane splash, favicons, and 1200x630 social preview</h2>
+  <div class="ground-grid">
+    <div class="ground tinted">
+      <span class="ground-label">Crane splash + favicons on #f6f3ec</span>
+      <div class="row">
+        <div class="cell"><img src="assets/svg/crane.svg" width="220" height="220" alt="Crane SVG"><code>crane.svg</code></div>
+        <div class="cell"><img src="assets/web/favicon.svg" width="32" height="32" alt="Favicon SVG"><code>favicon.svg</code></div>
+        <div class="cell"><img src="assets/web/apple-touch-icon.png" width="90" height="90" alt="Apple touch icon"><code>apple-touch-icon (180px @ 0.5x)</code></div>
+      </div>
+    </div>
+    <div class="ground white">
+      <span class="ground-label">Social preview card (1200x630 shown at 0.5x)</span>
+      <img class="social-preview" src="assets/web/social-preview.png" alt="Social preview 1200x630">
+    </div>
+  </div>
+</body>
+</html>
