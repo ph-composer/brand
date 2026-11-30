@@ -6,8 +6,8 @@ This document defines how to use the PH-Composer name, Lift mark, colour palette
 
 The PH-Composer mark is an isometric stack of pale blocks on a deep-maple slab, with one coloured block held above its place.
 
-- **Suite mark (`lift.svg`)**: green lifted block (`#b8d430`). Use for the PH-Composer suite, web pages, and shared documentation.
-- **SketchUp product mark (`lift-sketchup.svg`)**: orange lifted block (`#f2691e`). Use for PH-Composer for SketchUp icons, toolbars, and product lockups.
+- **Suite and default SketchUp mark (`lift.svg`)**: green lifted block (`#b8d430`). Use for the PH-Composer suite, PH-Composer for SketchUp (the flagship product), web pages, and shared documentation.
+- **Alternate orange product variant (`lift-sketchup.svg`)**: orange lifted block (`#f2691e`), retained in the kit for product-differentiated lockups when sibling products ship.
 - **Small sizes (24 px and below)**: always use the windowless `plain` variant (`lift-plain.svg` or `lift-sketchup-plain.svg`). Do not scale the windowed mark down to 16 px or 24 px.
 - **Splash illustration (`crane.svg`)**: tower crane holding the green block. Use for hero sections, splash screens, social cards, and documentation covers.
 

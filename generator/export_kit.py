@@ -32,7 +32,7 @@ LOCKUPS_DIR = ASSETS_DIR / "lockups"
 WEB_DIR = ASSETS_DIR / "web"
 
 PNG_SIZES = (16, 24, 32, 64, 128, 256, 512)
-CRANE_PNG_SIZES = (128, 256, 512)
+CRANE_PNG_SIZES = (64, 128, 256, 512)
 PLAIN_MAX_PX = 24
 
 
@@ -84,6 +84,13 @@ def export_pngs(variants: dict[str, tuple[str, str]]) -> None:
 def export_sketchup_icons(variants: dict[str, tuple[str, str]]) -> None:
     """Export SketchUp toolbar vector icons (SVG for Windows, PDF for macOS) and PNGs."""
     SKETCHUP_DIR.mkdir(parents=True, exist_ok=True)
+    vb_green_plain, body_green_plain = variants["lift-plain"]
+    green_svg = lift_mark.format_svg(vb_green_plain, body_green_plain, size=24)
+    (SKETCHUP_DIR / "lift-plain.svg").write_text(green_svg, encoding="utf-8")
+    (SKETCHUP_DIR / "lift-plain.pdf").write_bytes(render_pdf_bytes(green_svg, 24, 24))
+    (SKETCHUP_DIR / "lift-24.png").write_bytes(render_png_bytes(green_svg, 24))
+    (SKETCHUP_DIR / "lift-48.png").write_bytes(render_png_bytes(green_svg, 48))
+
     vb_plain, body_plain = variants["lift-sketchup-plain"]
     toolbar_svg = lift_mark.format_svg(vb_plain, body_plain, size=24)
     (SKETCHUP_DIR / "lift-sketchup-plain.svg").write_text(toolbar_svg, encoding="utf-8")
@@ -97,7 +104,7 @@ def export_sketchup_icons(variants: dict[str, tuple[str, str]]) -> None:
         render_png_bytes(toolbar_svg, 48)
     )
 
-    vb_full, body_full = variants["lift-sketchup"]
+    vb_full, body_full = variants["lift"]
     ext_svg = lift_mark.format_svg(vb_full, body_full, size=256)
     (SKETCHUP_DIR / "extension-icon-256.png").write_bytes(
         render_png_bytes(ext_svg, 256)
